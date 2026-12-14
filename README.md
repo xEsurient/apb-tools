@@ -81,9 +81,9 @@ facing. A spot list made for older map data is ignored for that district.
 Pick the game's `APBGame/Localization/INT` folder as the reference and your config as a zip or folder; the page adds
 the lines your files are missing (in English, ready to translate) and gives the merged config back as a zip.
 
-**Add the lines the game defines but its INT files leave out** (on by default) also adds 513 lines from the game's
+**Add the lines the game defines but its INT files leave out** (on by default) also adds 516 lines from the game's
 design data that the game's own INT files lack: mission titles and mission briefs (`MissionTemplates`,
-`TaskObjectives`), the Infected Pumpkin event texts and a few team names. Some belong to test missions; turn the
+`TaskObjectives`) and the Redhill ALIG 762 weapon and mod texts. Some belong to test missions; turn the
 option off to compare against the INT files only.
 
 **Previous game version** (optional, step 3): give the INT files of the game version your config was made for, and
@@ -142,7 +142,7 @@ Localisation keys must match the game's English (`INT`) key exactly, or the line
 ### Notes
 
 - Images come from the current retail client. HUD texture names, HUD icon names and their atlas layers come from the
-  current client's own design data (3,349 HUD textures, 405 HUD icons), so every name in the list exists in the game
+  current client's own design data (3,352 HUD textures, 405 HUD icons), so every name in the list exists in the game
   and its picture is the one the game uses. Two HUD textures point at effect textures outside the UI packages and
   have no preview; five HUD icons have no atlas layers and draw nothing.
 - Material previews show the material's main texture; in game the material may animate or tint differently.

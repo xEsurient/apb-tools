@@ -7,7 +7,7 @@
    "placements": 53,
    "with_mesh": 5,
    "meshes": 2,
-   "download": 11074,
+   "download": 11084,
    "bounds": [
     -20955.1,
     -24876.8128,
@@ -32,15 +32,15 @@
   {
    "name": "FinancialDistrict",
    "file": "FinancialDistrict.json",
-   "placements": 99297,
+   "placements": 99300,
    "with_mesh": 4426,
    "meshes": 2378,
    "download": 16467153,
    "bounds": [
     70073.1,
-    63711.0696,
+    63711.0774,
     192842.3,
-    190648.41999999998
+    190648.405
    ]
   },
   {
@@ -49,7 +49,7 @@
    "placements": 4933,
    "with_mesh": 1236,
    "meshes": 496,
-   "download": 3261785,
+   "download": 3261651,
    "bounds": [
     127742.1592,
     104241.5616,
@@ -63,7 +63,7 @@
    "placements": 4600,
    "with_mesh": 658,
    "meshes": 585,
-   "download": 3085223,
+   "download": 3085239,
    "bounds": [
     65648.4738,
     38958.5608,
@@ -102,15 +102,15 @@
   {
    "name": "WaterfrontDistrict",
    "file": "WaterfrontDistrict.json",
-   "placements": 92964,
+   "placements": 92966,
    "with_mesh": 3683,
    "meshes": 2047,
-   "download": 14859385,
+   "download": 14859401,
    "bounds": [
-    84508.3968,
-    56616.7862,
-    183444.99939999994,
-    216801.33659999995
+    84508.424,
+    56617.041,
+    183444.96700000006,
+    216801.31300000002
    ]
   },
   {
